@@ -7,10 +7,17 @@ const map = values.reduce((previous, current) => {
   const value = isNaN(previous[current]) ? 1 : previous[current] + 1;
   previous[current] = value;
   return previous;
-}, {} as Record<number, number>);
+}, {} as Record<string, number>);
 
-const orderedMap = Object.entries(map).sort((a, b) => {
+const descendingOrderedMap = Object.entries(map).sort((a, b) => {
   return b[1] - a[1];
 });
 
-console.log(Number(orderedMap[0][0]) * Number(orderedMap[1][0]) * Number(orderedMap[2][0]));
+const topThree = [
+  descendingOrderedMap[0][0],
+  descendingOrderedMap[1][0],
+  descendingOrderedMap[2][0],
+].map(Number);
+
+console.log('Product of the top three IDs:');
+console.log(topThree[0] * topThree[1] * topThree[2]);
