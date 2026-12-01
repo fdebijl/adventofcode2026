@@ -1,8 +1,11 @@
 {
   "extends": "@fdebijl/tsconfig",
   "compilerOptions": {
+    "module": "nodenext",
+    "target": "esnext",
     "outDir": "./dist",
     "rootDir": "./src",
+    "allowImportingTsExtensions": true,
     "types": [
       "node"
     ]
