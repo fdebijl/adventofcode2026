@@ -1,10 +1,19 @@
 {
   "name": "adventofcode2026",
   "private": true,
-  "main": "index.js",
+  "main": "dist/index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node src/index.ts",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
   },
+  "type": "module",
   "license": "UNLICENSED",
+  "dependencies": {},
+  "devDependencies": {
+    "@fdebijl/tsconfig": "1.2.2",
+    "@types/node": "24.19.4",
+    "typescript": "7.0.2"
+  },
   "packageManager": "pnpm@12.25.1+sha512.a6c677d7034d3d79af136f33db33cd6d4133d73fa565a06bd64a8f096d2537dd87a08d68e18ff377771ff51c18e2ec31be03b44670eb19e241890eae3aed016a"
 }
